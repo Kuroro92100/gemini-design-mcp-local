@@ -1,5 +1,5 @@
 import { GoogleGenAI } from "@google/genai";
-export const DEFAULT_MODEL = "gemini-2.5-flash-preview-05-20";
+export const DEFAULT_MODEL = "gemini-2.5-flash";
 function getApiKey() {
     const apiKey = process.env.GEMINI_API_KEY || process.env.API_KEY;
     if (!apiKey) {
